@@ -7,7 +7,7 @@ import { WhyWorkWithMeSection } from "@/components/why-work-with-me-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
 import { ThemeToggle } from "@/components/theme-toggle"
-
+// aa 
 export default function PortfolioPage() {
   return (
     <div className="min-h-screen bg-background">

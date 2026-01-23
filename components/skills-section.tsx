@@ -1,5 +1,5 @@
-import { Badge } from "@/components/ui/badge"
-import { Card } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge";
+import { Card } from "@/components/ui/card";
 
 const skillCategories = [
   {
@@ -14,9 +14,9 @@ const skillCategories = [
   {
     category: "Backend Development",
     skills: [
-      { name: "Node.js", level: "advanced" },
-      { name: "Express.js", level: "advanced" },
-      { name: "MongoDB", level: "intermediate" },
+      { name: "Node.js", level: "expert" },
+      { name: "Express.js", level: "expert" },
+      { name: "MongoDB", level: "expert" },
       { name: "PostgreSQL", level: "intermediate" },
     ],
   },
@@ -24,19 +24,21 @@ const skillCategories = [
     category: "Tools & Services",
     skills: [
       { name: "Git & GitHub", level: "expert" },
-      { name: "Vercel", level: "advanced" },
+      { name: "Vercel", level: "expert" },
       { name: "Stripe", level: "intermediate" },
-      { name: "REST APIs", level: "advanced" },
+      { name: "REST APIs", level: "expert" },
     ],
   },
-]
+];
 
 export function SkillsSection() {
   return (
     <section className="py-24 px-4">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-balance">Skills & Technologies</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-balance">
+            Skills & Technologies
+          </h2>
           <p className="text-muted-foreground text-xl max-w-2xl mx-auto text-balance">
             Tools I use to build exceptional digital experiences
           </p>
@@ -49,12 +51,24 @@ export function SkillsSection() {
               className="p-6 bg-card/50 backdrop-blur-sm border-border/50 hover:shadow-lg transition-all"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              <h3 className="text-xl font-semibold mb-6 text-balance">{category.category}</h3>
+              <h3 className="text-xl font-semibold mb-6 text-balance">
+                {category.category}
+              </h3>
               <div className="space-y-3">
                 {category.skills.map((skill) => (
-                  <div key={skill.name} className="flex items-center justify-between group">
-                    <span className="text-sm font-medium group-hover:text-primary transition-colors">{skill.name}</span>
-                    <Badge variant={skill.level === "expert" ? "default" : "secondary"} className="text-xs capitalize">
+                  <div
+                    key={skill.name}
+                    className="flex items-center justify-between group"
+                  >
+                    <span className="text-sm font-medium group-hover:text-primary transition-colors">
+                      {skill.name}
+                    </span>
+                    <Badge
+                      variant={
+                        skill.level === "expert" ? "default" : "secondary"
+                      }
+                      className="text-xs capitalize"
+                    >
                       {skill.level}
                     </Badge>
                   </div>
@@ -65,5 +79,5 @@ export function SkillsSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

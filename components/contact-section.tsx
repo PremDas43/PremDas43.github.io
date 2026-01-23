@@ -1,27 +1,33 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Label } from "@/components/ui/label"
-import { Mail, Github, Linkedin, Send } from "lucide-react"
-import { useState } from "react"
+import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { Mail, Github, Linkedin, Send } from "lucide-react";
+import { useState } from "react";
 
 const contactLinks = [
   {
     icon: Mail,
     label: "Email",
-    value: "prem@example.com",
-    href: "mailto:prem@example.com",
+    value: "premshakti.ps@gmail.com",
+    href: "mailto:premshakti.ps@gmail.com",
   },
   {
     icon: Github,
     label: "GitHub",
-    value: "github.com/prem",
-    href: "https://github.com",
+    value: "github.com/premshakti",
+    href: "https://github.com/premshakti",
   },
   {
     icon: Linkedin,
@@ -29,25 +35,27 @@ const contactLinks = [
     value: "linkedin.com/in/prem",
     href: "https://linkedin.com",
   },
-]
+];
 
 export function ContactSection() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: "",
-  })
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    console.log("Form submitted:", formData)
-  }
+    e.preventDefault();
+    console.log("Form submitted:", formData);
+  };
 
   return (
     <section id="contact" className="py-24 px-4 bg-muted/30">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-balance">Let's Work Together</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-balance">
+            Let's Work Together
+          </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto text-balance">
             Have a project in mind? Let's create something exceptional.
           </p>
@@ -56,7 +64,7 @@ export function ContactSection() {
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2 space-y-4">
             {contactLinks.map((link) => {
-              const Icon = link.icon
+              const Icon = link.icon;
               return (
                 <a
                   key={link.label}
@@ -72,10 +80,12 @@ export function ContactSection() {
                     <div className="font-medium text-xs text-muted-foreground uppercase tracking-wider">
                       {link.label}
                     </div>
-                    <div className="text-sm font-medium text-foreground mt-1">{link.value}</div>
+                    <div className="text-sm font-medium text-foreground mt-1">
+                      {link.value}
+                    </div>
                   </div>
                 </a>
-              )
+              );
             })}
           </div>
 
@@ -96,7 +106,9 @@ export function ContactSection() {
                     id="name"
                     placeholder="Your name"
                     value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    onChange={(e) =>
+                      setFormData({ ...formData, name: e.target.value })
+                    }
                     required
                     className="h-11"
                   />
@@ -111,7 +123,9 @@ export function ContactSection() {
                     type="email"
                     placeholder="your.email@example.com"
                     value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    onChange={(e) =>
+                      setFormData({ ...formData, email: e.target.value })
+                    }
                     required
                     className="h-11"
                   />
@@ -126,7 +140,9 @@ export function ContactSection() {
                     placeholder="Tell me about your project..."
                     rows={5}
                     value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    onChange={(e) =>
+                      setFormData({ ...formData, message: e.target.value })
+                    }
                     required
                   />
                 </div>
@@ -141,5 +157,5 @@ export function ContactSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

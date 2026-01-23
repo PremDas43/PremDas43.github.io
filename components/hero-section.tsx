@@ -1,7 +1,8 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowRight, BookOpen, Github, Linkedin, Mail } from "lucide-react"
+import Link from "next/link"
 
 export function HeroSection() {
   const scrollToProjects = () => {
@@ -21,21 +22,30 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
 
       <div className="relative z-10 max-w-5xl mx-auto text-center space-y-8 animate-fade-in">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-sm font-medium text-primary">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-          </span>
-          Available for new projects
+        <div className="relative mx-auto mb-6">
+          <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl shadow-primary/10 mx-auto">
+            <img
+              src="./prem.jpeg"
+              alt="Prem - Full Stack Developer"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-background border border-primary/20 text-sm font-medium text-primary shadow-lg text-nowrap">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+            </span>
+            Available for hire
+          </div>
         </div>
 
         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-balance leading-tight">
-          Crafting <span className="text-primary">pixel-perfect</span> web experiences
+          Creating <span className="text-primary">scalable modern</span> web experiences
+            
         </h1>
 
         <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-          Full-stack developer specializing in React, Next.js, and modern web technologies. Building accessible,
-          performant applications for startups and agencies.
+          Full-stack developer building high-performance web apps using React, Next.js, and modern tools.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6">
@@ -53,7 +63,14 @@ export function HeroSection() {
           </Button>
         </div>
 
-        <div className="flex gap-4 justify-center items-center pt-8">
+         <div className="flex gap-4 justify-center items-center pt-8">
+          <Link
+            href="/blog"
+            className="h-10 px-4 rounded-lg bg-primary/10 hover:bg-primary/20 border border-primary/20 transition-colors flex items-center justify-center gap-2 text-sm font-medium text-primary"
+          >
+            <BookOpen className="h-4 w-4" />
+            Read My Blog
+          </Link>
           <a
             href="https://github.com"
             target="_blank"

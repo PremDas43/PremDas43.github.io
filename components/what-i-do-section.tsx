@@ -6,23 +6,23 @@ const services = [
     icon: LayoutDashboard,
     title: "SaaS & Admin Dashboards",
     description:
-      "Build intuitive, data-rich interfaces that help teams make better decisions and manage operations efficiently.",
+      "I design and build clean, scalable admin panels and internal tools that help teams manage data efficiently.",
   },
   {
     icon: Zap,
     title: "Performance Optimization",
-    description: "Deliver lightning-fast experiences that improve conversion rates and keep users engaged.",
+    description: "I improve application speed, API performance, and frontend rendering to deliver smooth user experiences.",
   },
   {
     icon: Lock,
     title: "Authentication & APIs",
-    description: "Implement secure, scalable backend systems with robust authentication and RESTful API design.",
+    description: "I implement secure authentication, role-based access, and reliable REST APIs for production-ready apps.",
   },
   {
     icon: CreditCard,
     title: "Payments & Integrations",
     description:
-      "Seamlessly integrate payment processors and third-party services to extend your product capabilities.",
+      "I integrate Stripe, third-party APIs, and automation tools to support real business workflows.",
   },
 ]
 

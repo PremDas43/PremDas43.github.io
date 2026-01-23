@@ -5,11 +5,11 @@ import { ExternalLink, Github, TrendingUp } from "lucide-react"
 
 const projects = [
   {
-    title: "TaskFlow",
+    title: "SaaS Admin Dashboard",
     subtitle: "Project Management SaaS",
     description: "All-in-one platform with real-time collaboration and automated reporting",
-    problem: "Remote teams struggled with fragmented tools and missed deadlines",
-    solution: "Built an all-in-one platform with real-time collaboration, task tracking, and automated reporting",
+    problem: "The client needed a scalable admin dashboard to manage users, roles, and business data efficiently.",
+    solution: "I built a responsive admin panel using Next.js and Tailwind with authentication, role-based access, and reusable table components.",
     impact: "40% reduction in project delays",
     metrics: "200+ teams",
     techStack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS"],
@@ -58,7 +58,7 @@ export function ProjectsSection() {
           {projects.map((project, index) => (
             <Card
               key={project.title}
-              className="flex flex-col transition-all hover:shadow-xl hover:-translate-y-1 group border-border/50 bg-card/50 backdrop-blur-sm"
+              className="flex flex-col pt-0 transition-all hover:shadow-xl hover:-translate-y-1 group border-border/50 bg-card/50 backdrop-blur-sm"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="h-2 w-full bg-gradient-to-r from-primary via-accent to-primary rounded-t-lg" />

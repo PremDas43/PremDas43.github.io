@@ -5,17 +5,22 @@ import { ExternalLink, Github, TrendingUp } from "lucide-react"
 
 const projects = [
   {
-    title: "SaaS Admin Dashboard",
-    subtitle: "Project Management SaaS",
-    description: "All-in-one platform with real-time collaboration and automated reporting",
-    problem: "The client needed a scalable admin dashboard to manage users, roles, and business data efficiently.",
-    solution: "I built a responsive admin panel using Next.js and Tailwind with authentication, role-based access, and reusable table components.",
-    impact: "40% reduction in project delays",
-    metrics: "200+ teams",
-    techStack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS"],
-    liveUrl: "#",
-    githubUrl: "#",
-  },
+  title: "LinkLaunch",
+  subtitle: "AI Resume & Job Platform",
+  description:
+    "An AI-powered platform to build ATS-friendly resumes, generate cover letters, and apply for jobs seamlessly.",
+  problem:
+    "Job seekers struggle to create ATS-optimized resumes, write effective cover letters, and manage job applications in one place.",
+  solution:
+    "Built a full-stack web app with authentication and payment integration where users can create resumes using AI, generate cover letters, and apply for jobs—all in a single platform.",
+  impact:
+    "Build resumes, apply jobs with AI",
+  metrics:
+    "ATS-optimized resumes | Integrated payments",
+  techStack: ["Next.js", "Node.js", "MongoDB", "AI APIs", "Payment Gateway"],
+  liveUrl: "https://linklaunch.sdssoftltd.co.uk/",
+  githubUrl: "#",
+},
   {
     title: "AnalyticsPro",
     subtitle: "Marketing Dashboard",
@@ -30,16 +35,21 @@ const projects = [
     githubUrl: "#",
   },
   {
-    title: "PayFlow",
-    subtitle: "Subscription Manager",
-    description: "Flexible subscription and billing management system",
-    problem: "SaaS companies needed flexible subscription handling with multiple payment providers",
-    solution: "Developed a headless billing system supporting Stripe and PayPal with webhook management",
-    impact: "$500K+ processed",
-    metrics: "99.9% uptime",
-    techStack: ["Next.js", "Stripe API", "PostgreSQL", "Prisma"],
-    liveUrl: "#",
-    githubUrl: "#",
+    title: "Diagram Offline Tool",
+    subtitle: "Offline Diagram Editor",
+    description:
+      "A fast, privacy-first diagram editor that works offline after initial load with JSON import/export support.",
+    problem:
+      "Most diagram tools require internet, login, and store user data on servers, making them slow, privacy-invasive, and unusable offline.",
+    solution:
+      "Built a lightweight diagram editor using Next.js that works entirely in the browser after the first load. No login, no database. Users can create diagrams, export them as JSON, and re-import them on any device for seamless editing.",
+    impact:
+      "Offline diagrams with full privacy",
+    metrics:
+      "100% offline usability | Zero backend dependency",
+    techStack: ["Next.js", "TypeScript", "Canvas/SVG", "Tailwind CSS"],
+    liveUrl: "https://diagram-offline-tool-jbc7.vercel.app/",
+    githubUrl: "https://github.com/PremShakti/diagram-offline-tool",
   },
 ]
 

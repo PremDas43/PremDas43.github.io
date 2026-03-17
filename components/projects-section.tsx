@@ -69,6 +69,7 @@ export function ProjectsSection() {
             <Card
               key={project.title}
               className="flex flex-col pt-0 transition-all hover:shadow-xl hover:-translate-y-1 group border-border/50 bg-card/50 backdrop-blur-sm"
+              className="flex flex-col pt-0 transition-all hover:shadow-xl hover:-translate-y-1 group border-border/50 bg-card/50 backdrop-blur-sm"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="h-2 w-full bg-gradient-to-r from-primary via-accent to-primary rounded-t-lg" />

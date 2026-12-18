@@ -8,33 +8,39 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Prem — Full-Stack Developer",
+  metadataBase: new URL("https://premdas43.github.io"),
+  title: {
+    default: "Prem Chandra Das — Full-Stack Developer (React, Next.js, Node.js)",
+    template: "%s | Prem Chandra Das",
+  },
   description:
-    "Full-stack developer specializing in React, Next.js, Node.js, and SaaS dashboards. Building fast, scalable web applications for startups and agencies.",
-  keywords: ["Full-stack developer", "React developer", "Next.js", "SaaS", "Web development"],
-  authors: [{ name: "Prem" }],
+    "Prem Chandra Das (PremShakti) is a full-stack developer from Bihar, India, building fast, scalable web apps and SaaS dashboards with React, Next.js and Node.js.",
+  keywords: [
+    "Prem Chandra Das",
+    "Prem Chandra Das developer",
+    "PremShakti",
+    "Prem Shakti",
+    "Full-stack developer",
+    "React developer",
+    "Next.js developer",
+    "Bihar",
+  ],
+  authors: [{ name: "Prem Chandra Das", url: "https://premdas43.github.io" }],
+  creator: "Prem Chandra Das",
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   openGraph: {
-    title: "Prem — Full-Stack Developer",
-    description: "Building fast, scalable web applications for startups and agencies",
+    title: "Prem Chandra Das — Full-Stack Developer",
+    description: "Building fast, scalable web applications for startups and agencies.",
+    url: "https://premdas43.github.io",
+    siteName: "Prem Chandra Das",
+    images: [{ url: "/prem.jpeg", width: 800, height: 800, alt: "Prem Chandra Das" }],
     type: "website",
   },
-  generator: "v0.app",
-  icons: {
-    icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-    ],
-    apple: "/apple-icon.png",
+  twitter: {
+    card: "summary_large_image",
+    title: "Prem Chandra Das — Full-Stack Developer",
+    images: ["/prem.jpeg"],
   },
 }
 
@@ -46,6 +52,25 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`font-sans antialiased`}>
+        <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Prem Chandra Das",
+      alternateName: ["PremShakti", "Prem Shakti"],
+      jobTitle: "Full-Stack Developer",
+      url: "https://premdas43.github.io",
+      image: "https://premdas43.github.io/prem.jpeg",
+      address: { "@type": "PostalAddress", addressRegion: "Bihar", addressCountry: "IN" },
+      sameAs: [
+        "https://github.com/premdas43",
+        "https://www.linkedin.com/in/YOUR-ID",
+      ],
+    }),
+  }}
+/>
         {children}
         <Analytics />
       </body>

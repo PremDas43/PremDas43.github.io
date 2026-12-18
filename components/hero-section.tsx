@@ -26,7 +26,7 @@ export function HeroSection() {
           <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl shadow-primary/10 mx-auto">
             <img
               src="./prem.jpeg"
-              alt="Prem - Full Stack Developer"
+              alt="Prem Chandra Das, full-stack developer"
               className="w-full h-full object-cover"
             />
           </div>

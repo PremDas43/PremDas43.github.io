@@ -21,6 +21,15 @@ const skillCategories = [
     ],
   },
   {
+  category: "AI & Agents",
+  skills: [
+    { name: "RAG Pipelines", level: "intermediate" },
+    { name: "LLM APIs", level: "expert" },
+    { name: "AI Agents & Tool Calling", level: "intermediate" },
+    { name: "Vector Databases", level: "intermediate" },
+  ],
+},
+  {
     category: "Tools & Services",
     skills: [
       { name: "Git & GitHub", level: "expert" },

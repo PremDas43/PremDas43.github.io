@@ -1,17 +1,17 @@
-"use client"
+"use client";
 
-import { Button } from "@/components/ui/button"
-import { ArrowRight, BookOpen, Github, Linkedin, Mail } from "lucide-react"
-import Link from "next/link"
+import { Button } from "@/components/ui/button";
+import { ArrowRight, BookOpen, Github, Linkedin, Mail } from "lucide-react";
+import Link from "next/link";
 
 export function HeroSection() {
   const scrollToProjects = () => {
-    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
-  }
+    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   const scrollToContact = () => {
-    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
-  }
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <section className="relative min-h-screen flex items-center justify-center px-4 py-20 overflow-hidden">
@@ -25,7 +25,7 @@ export function HeroSection() {
         <div className="relative mx-auto mb-6">
           <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl shadow-primary/10 mx-auto">
             <img
-              src="./prem.jpeg"
+              src="/prem.jpeg"
               alt="Prem Chandra Das, full-stack developer"
               className="w-full h-full object-cover"
             />
@@ -40,16 +40,21 @@ export function HeroSection() {
         </div>
 
         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-balance leading-tight">
-          Creating <span className="text-primary">scalable modern</span> web experiences
-            
+          Building <span className="text-primary">scalable web apps</span> and
+          agentic AI
         </h1>
 
         <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-          Full-stack developer building high-performance web apps using React, Next.js, and modern tools.
+          Prem Chandra Das, full-stack developer building web apps and AI
+          products with React, Next.js, RAG and AI agents.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6">
-          <Button size="lg" onClick={scrollToProjects} className="min-w-[180px] text-base h-12">
+          <Button
+            size="lg"
+            onClick={scrollToProjects}
+            className="min-w-[180px] text-base h-12"
+          >
             View My Work
             <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
@@ -63,7 +68,7 @@ export function HeroSection() {
           </Button>
         </div>
 
-         <div className="flex gap-4 justify-center items-center pt-8">
+        <div className="flex gap-4 justify-center items-center pt-8">
           <Link
             href="/blog"
             className="h-10 px-4 rounded-lg bg-primary/10 hover:bg-primary/20 border border-primary/20 transition-colors flex items-center justify-center gap-2 text-sm font-medium text-primary"
@@ -96,5 +101,5 @@ export function HeroSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -26,8 +26,8 @@ const contactLinks = [
   {
     icon: Github,
     label: "GitHub",
-    value: "github.com/premshakti",
-    href: "https://github.com/premshakti",
+    value: "github.com/PremDas43",
+    href: "https://github.com/PremDas43",
   },
   {
     icon: Linkedin,

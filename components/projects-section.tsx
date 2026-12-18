@@ -53,7 +53,7 @@ const projects = [
     metrics: "100% offline usability | Zero backend dependency",
     techStack: ["Next.js", "TypeScript", "Canvas/SVG", "Tailwind CSS"],
     liveUrl: "https://diagram-offline-tool-jbc7.vercel.app/",
-    githubUrl: "https://github.com/PremShakti/diagram-offline-tool",
+    githubUrl: "https://github.com/PremDas43/diagram-offline-tool",
   },
 ];
 

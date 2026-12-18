@@ -17,16 +17,16 @@ const skillCategories = [
       { name: "Node.js", level: "expert" },
       { name: "Express.js", level: "expert" },
       { name: "MongoDB", level: "expert" },
-      { name: "PostgreSQL", level: "intermediate" },
+      { name: "PostgreSQL", level: "expert" },
     ],
   },
   {
   category: "AI & Agents",
   skills: [
-    { name: "RAG Pipelines", level: "intermediate" },
+    { name: "RAG Pipelines", level: "expert" },
     { name: "LLM APIs", level: "expert" },
-    { name: "AI Agents & Tool Calling", level: "intermediate" },
-    { name: "Vector Databases", level: "intermediate" },
+    { name: "AI Agents & Tool Calling", level: "expert" },
+    { name: "Vector Databases", level: "expert" },
   ],
 },
   {
@@ -34,7 +34,7 @@ const skillCategories = [
     skills: [
       { name: "Git & GitHub", level: "expert" },
       { name: "Vercel", level: "expert" },
-      { name: "Stripe", level: "intermediate" },
+      { name: "Stripe", level: "expert" },
       { name: "REST APIs", level: "expert" },
     ],
   },

@@ -52,7 +52,7 @@ const projects = [
     impact: "Offline diagrams with full privacy",
     metrics: "100% offline usability | Zero backend dependency",
     techStack: ["Next.js", "TypeScript", "Canvas/SVG", "Tailwind CSS"],
-    liveUrl: "https://diagram-offline-tool-jbc7.vercel.app/",
+    liveUrl: "https://diagram-offline-tool.vercel.app",
     githubUrl: "https://github.com/PremDas43/diagram-offline-tool",
   },
 ];

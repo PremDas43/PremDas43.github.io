@@ -23,7 +23,7 @@ const projects = [
     metrics: "ATS-optimized resumes | Integrated payments",
     techStack: ["Next.js", "Node.js", "MongoDB", "AI APIs", "Payment Gateway"],
     liveUrl: "https://linklaunch.sdssoftltd.co.uk/",
-    githubUrl: "#",
+    githubUrl: "",
   },
   {
     title: "Knowora AI",
@@ -85,16 +85,18 @@ export function ProjectsSection() {
                     <TrendingUp className="h-6 w-6 text-primary" />
                   </div>
                   <div className="flex gap-2">
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl || "#"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="h-9 w-9 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
+                      >
+                        <Github className="h-4 w-4" />
+                      </a>
+                    )}
                     <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="h-9 w-9 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
-                    >
-                      <Github className="h-4 w-4" />
-                    </a>
-                    <a
-                      href={project.liveUrl}
+                      href={project.liveUrl || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="h-9 w-9 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
@@ -147,7 +149,7 @@ export function ProjectsSection() {
                   className="w-full mt-auto group-hover:bg-primary/90 transition-colors"
                 >
                   <a
-                    href={project.liveUrl}
+                    href={project.liveUrl || "#"}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -157,7 +159,7 @@ export function ProjectsSection() {
                 </Button>
               </CardContent>
             </Card>
-          ))}
+          ))} 
         </div>
       </div>
     </section>

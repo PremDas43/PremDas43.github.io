@@ -1,7 +1,14 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { ArrowRight, BookOpen, Github, Linkedin, Mail } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpen,
+  Download,
+  Github,
+  Linkedin,
+  Mail,
+} from "lucide-react";
 import Link from "next/link";
 
 export function HeroSection() {
@@ -53,6 +60,7 @@ export function HeroSection() {
           <Button
             size="lg"
             onClick={scrollToProjects}
+            title="View my work"
             className="min-w-[180px] text-base h-12"
           >
             View My Work
@@ -62,24 +70,43 @@ export function HeroSection() {
             size="lg"
             variant="outline"
             onClick={scrollToContact}
+            title="Get in touch"
             className="min-w-[180px] text-base h-12 bg-background/50 backdrop-blur-sm"
           >
             Get In Touch
+          </Button>
+          <Button
+            asChild
+            size="lg"
+            variant="outline"
+            title="Download my resume"
+            className="min-w-[180px] text-base h-12 bg-background/50 backdrop-blur-sm"
+          >
+            <a
+              href="https://drive.google.com/file/d/1FtszDfno1O-RGylbQDNaKTyks9MdvVOr/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download Resume
+              <Download className="h-5 w-5" />
+            </a>
           </Button>
         </div>
 
         <div className="flex gap-4 justify-center items-center pt-8">
           <Link
             href="/blog"
+            title="Read my blog"
             className="h-10 px-4 rounded-lg bg-primary/10 hover:bg-primary/20 border border-primary/20 transition-colors flex items-center justify-center gap-2 text-sm font-medium text-primary"
           >
             <BookOpen className="h-4 w-4" />
             Read My Blog
           </Link>
           <a
-            href="https://github.com"
+            href="https://github.com/PremDas43"
             target="_blank"
             rel="noopener noreferrer"
+            title="Visit my GitHub profile"
             className="h-10 w-10 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
           >
             <Github className="h-5 w-5" />
@@ -88,12 +115,14 @@ export function HeroSection() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
+            title="Visit my LinkedIn profile"
             className="h-10 w-10 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
           >
             <Linkedin className="h-5 w-5" />
           </a>
           <a
             href="mailto:prem@example.com"
+            title="Send me an email"
             className="h-10 w-10 rounded-lg bg-muted hover:bg-accent transition-colors flex items-center justify-center"
           >
             <Mail className="h-5 w-5" />
